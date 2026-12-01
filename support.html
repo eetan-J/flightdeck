@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlightDeck — Support</title><style>:root { color-scheme: dark; --bg:#0b1222; --card:rgba(255,255,255,.055); --line:rgba(255,255,255,.08); --text:#fff; --muted:rgba(255,255,255,.6); --accent:#5ad8ff; }
+* { box-sizing: border-box; }
+body { margin:0; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; color:var(--text);
+       background: radial-gradient(1200px 600px at 70% -10%, #1b3a72 0%, transparent 60%), var(--bg); min-height:100vh; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display:flex; align-items:center; gap:16px; margin-bottom: 28px; }
+header .logo { width:64px; height:64px; flex:none; }
+h1 { font: 700 34px/1.1 ui-rounded, -apple-system, sans-serif; margin:0; letter-spacing:-.5px; }
+h2 { font: 650 18px/1.3 -apple-system, sans-serif; margin: 0 0 8px; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.card { background: var(--card); border:1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin: 14px 0; }
+a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+nav { display:flex; gap:18px; margin: 8px 0 30px; font-weight: 600; }
+ul { padding-left: 20px; margin: 6px 0; } li { margin: 4px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+.pill { display:inline-block; padding: 8px 16px; border-radius: 999px; background: var(--accent); color:#04121f; font-weight:700; }
+</style></head>
+<body><main>
+<header><svg class="logo" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-label="FlightDeck"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0d1430"/><stop offset="1" stop-color="#1a3d80"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#g)"/><path d="M32.0 12.0 L34.4 14.8 L34.4 26.4 L51.2 34.8 L51.2 38.0 L34.4 33.6 L34.2 44.0 L42.4 48.4 L42.4 50.8 L32.0 48.8 L21.6 50.8 L21.6 48.4 L29.8 44.0 L29.6 33.6 L12.8 38.0 L12.8 34.8 L29.6 26.4 L29.6 14.8Z" fill="#fff" transform="rotate(45 32 32)"/></svg><div><h1>Support</h1><p class="sub">Help with FlightDeck for Mac</p></div></header>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<div class="card"><h2>Get in touch</h2>
+<p>Found a bug or have an idea? Open an issue and we'll get back to you.</p>
+<p><a class="pill" id="issues" href="#">Contact support</a></p></div>
+
+<div class="card"><h2>Where is the app?</h2>
+<p>FlightDeck lives in your <strong>menu bar</strong> (the small plane icon with a number). Click it for the compact tracker, settings and quit.</p></div>
+
+<div class="card"><h2>Opening the big tracker</h2>
+<p>Move your cursor to the very top-middle of your screen and hold it there for a moment. A small pill fills up and the tracker drops down.
+Press <strong>Esc</strong> or click outside to close it. You can change the hold time or turn this off in Settings › General.</p></div>
+
+<div class="card"><h2>No flights showing?</h2>
+<ul>
+<li>Check your internet connection.</li>
+<li>FlightDeck updates once a minute using free public flight data. On very heavy use, updates may pause until the daily reset (midnight UTC).</li>
+<li>Coverage depends on community receivers, so some remote areas show fewer aircraft.</li>
+</ul></div>
+
+<div class="card"><h2>Wallpaper & screensaver</h2>
+<p>Turn the live wallpaper or the idle screensaver on or off in Settings › Wallpaper &amp; Saver. Your original desktop picture is restored when the wallpaper is turned off or the app quits.</p></div>
+<p class="muted">Flight data © adsb.lol contributors (ODbL).</p>
+</main>
+<script>
+  // Links to this repository's GitHub Issues, whatever the account/repo name is.
+  const user = location.hostname.split('.')[0];
+  const repo = location.pathname.split('/').filter(Boolean)[0] || '';
+  document.getElementById('issues').href = repo ? `https://github.com/${user}/${repo}/issues` : `https://github.com/${user}`;
+</script>
+</body></html>
